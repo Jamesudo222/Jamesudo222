@@ -15,7 +15,7 @@ I explore practical methods for evaluating AI systems, improving data quality, p
 | AI Quality Intelligence | SQL-based reviewer agreement and quality analytics |
 | Intelligent Document Processing Lab | OCR text quality and privacy screening |
 
-These are AI-assisted independent prototypes using synthetic fixtures, with 40 included unit tests. They are not former-employer work or production benchmarks.
+These are AI-assisted independent prototypes using synthetic fixtures, with 64 included Python unit tests. They are not former-employer work or production benchmarks.
 
 ## Technical interests
 
@@ -23,7 +23,8 @@ Python · SQL · LLM evaluation · AI safety · Privacy engineering · Workflow 
 
 ## Professional links
 
-- [Portfolio website source and project overview](https://github.com/Jamesudo222/Jamesudo222.github.io)
+- [Explore all six public interactive project demos](https://jamesudo222.github.io/#projects) — no GitHub login required
+- [Public browser demonstration source and tests](https://github.com/Jamesudo222/Jamesudo222.github.io)
 - [LinkedIn](https://www.linkedin.com/in/james-udochukwu-4826a43)
 
-The [flagship evaluation engine](https://github.com/Jamesudo222/llm-evaluation-engine) and [companion project repository](https://github.com/Jamesudo222/Professional-Projects) are currently private during development. Public source access is not yet available.
+The [flagship evaluation engine](https://github.com/Jamesudo222/llm-evaluation-engine) and [companion project repository](https://github.com/Jamesudo222/Professional-Projects) are currently private during development. The public website provides interactive synthetic demonstrations, case studies and limitations; private backend source access is not yet available.
