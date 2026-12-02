@@ -8,14 +8,14 @@ I explore practical methods for evaluating AI systems, improving data quality, p
 
 | Project | Focus |
 | --- | --- |
-| LLM Evaluation Engine | Scoped evaluation API, Alembic migrations, PostgreSQL shared rate controls and rubric regression |
+| LLM Evaluation Engine | Scoped evaluation API, Alembic migrations, PostgreSQL shared rate controls, rubric regression and external numeric-answer evaluation |
 | AI Safety Regression Toolkit | Versioned synthetic safety fixtures and baseline/candidate regression analysis |
 | Privacy Guard Engine | PII detection, redaction and exact-span regression metrics |
 | Agent Reliability Lab | Trace validation, tool failure and latency/call budgets |
 | AI Quality Intelligence | SQL-based reviewer agreement and cohort quality analytics |
 | Intelligent Document Processing Lab | Local Tesseract integration, invoice field validation and OCR quality metrics |
 
-These are AI-assisted independent prototypes using synthetic fixtures, with 146 included Python unit tests. They are not former-employer work or production benchmarks.
+These are AI-assisted independent prototypes using synthetic fixtures, with 160 included Python unit tests. They are not former-employer work or production benchmarks.
 
 ## Technical interests
 
@@ -24,6 +24,7 @@ Python · SQL · LLM evaluation · AI safety · Privacy engineering · Workflow 
 ## Professional links
 
 - [Explore all six public interactive project demos](https://jamesudo222.github.io/#projects) — no GitHub login required
+- [External benchmark control results](https://jamesudo222.github.io/#external-benchmark) — not model performance
 - [Public browser demonstration source and tests](https://github.com/Jamesudo222/Jamesudo222.github.io)
 - [LinkedIn](https://www.linkedin.com/in/james-udochukwu-4826a43)
 
