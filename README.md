@@ -8,14 +8,14 @@ I explore practical methods for evaluating AI systems, improving data quality, p
 
 | Project | Focus |
 | --- | --- |
-| LLM Evaluation Engine | Weighted rubric scoring and mandatory safety gates |
+| LLM Evaluation Engine | Authenticated evaluation API, persistent rubric records and mandatory safety gates |
 | AI Safety Regression Toolkit | Synthetic confidentiality and mock tool authorization checks |
-| Privacy Guard Engine | Pattern-based PII detection and redaction |
-| Agent Reliability Lab | Trace validation and task completion checks |
-| AI Quality Intelligence | SQL-based reviewer agreement and quality analytics |
+| Privacy Guard Engine | PII detection, redaction and exact-span regression metrics |
+| Agent Reliability Lab | Trace validation, tool failure and latency/call budgets |
+| AI Quality Intelligence | SQL-based reviewer agreement and cohort quality analytics |
 | Intelligent Document Processing Lab | OCR text quality and privacy screening |
 
-These are AI-assisted independent prototypes using synthetic fixtures, with 64 included Python unit tests. They are not former-employer work or production benchmarks.
+These are AI-assisted independent prototypes using synthetic fixtures, with 92 included Python unit tests. They are not former-employer work or production benchmarks.
 
 ## Technical interests
 
