@@ -26,6 +26,7 @@ Python · SQL · LLM evaluation · AI safety · Privacy engineering · Workflow 
 - [Professional website](https://jamesudo222.github.io/) — summary, skills, education and certifications
 - [Explore all six public interactive project demos](https://jamesudo222.github.io/projects/) — no GitHub login required
 - [External benchmark control results](https://jamesudo222.github.io/demos/llm-evaluation/#external-benchmark) — not model performance
+- [Cloud staging verification evidence](https://jamesudo222.github.io/demos/llm-evaluation/#cloud-staging) — six credential-free HTTPS checks, temporary free staging
 - [Public browser demonstration source and tests](https://github.com/Jamesudo222/Jamesudo222.github.io)
 - [LinkedIn](https://www.linkedin.com/in/james-udochukwu-4826a43)
 
